@@ -1,5 +1,5 @@
 1. **Endpoint**: `/v1/api/application/user-contact/create`
-2. **Method**: `GET`
+2. **Method**: `POST`
 3. **Headers**: 
 
 Field            | Data type     | Description | Validate
