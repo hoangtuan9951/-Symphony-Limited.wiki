@@ -1,4 +1,4 @@
-1. **Endpoint**: `/v1/faqs`
+1. **Endpoint**: `/v1/api/application/faqs`
 2. **Method**: `GET`
 3. **Headers**: 
 
