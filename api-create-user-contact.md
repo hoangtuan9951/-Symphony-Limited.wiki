@@ -1,4 +1,4 @@
-1. **Endpoint**: `/v1/user-contact/create`
+1. **Endpoint**: `/v1/api/application/user-contact/create`
 2. **Method**: `GET`
 3. **Headers**: 
 
