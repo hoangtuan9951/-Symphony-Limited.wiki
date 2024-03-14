@@ -1,4 +1,4 @@
-1. **Endpoint**: `/v1/abouts`
+1. **Endpoint**: `/v1/api/application/abouts`
 2. **Method**: `GET`
 3. **Headers**: 
 
