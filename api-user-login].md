@@ -1,11 +1,11 @@
-1. **Endpoint**: `/v1/logout`
+1. **Endpoint**: `/v1/login`
 2. **Method**: `POST`
 3. **Headers**: 
 
 Field            | Data type     | Description | Validate
 ---------------- | ------------- | ------------|---------
-api_key   | String         | authorization | required
-token   | String         | token | required
+username   | String         | username | required
+password   | String         | password | required
 
 4. **Common params**: 
 
@@ -15,6 +15,7 @@ token   | String         | token | required
 ```json
 {
     "success": true,
+    "token": string
 }
  ```
 
