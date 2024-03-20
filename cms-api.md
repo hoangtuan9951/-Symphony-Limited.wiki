@@ -10,5 +10,5 @@
 ### 10. [API faq info](api-faq-info])
 ### 11. [API detail about](api-detail-about])
 ### 12. [API user contact](api-user-contact])
-### 13. [API user login](api-user-login])
-### 14. [API user logout ](api-user-logout])
+### 13. [API user login](api-user-login)
+### 14. [API user logout ](api-user-logout)
