@@ -1,3 +1,2 @@
-1: api create contact
-2: api delete contact
-3: api search contact
+### 1. [API get user contact](api-get-user-contact)
+### 2. [API update user contact](api-update-user-contact)
