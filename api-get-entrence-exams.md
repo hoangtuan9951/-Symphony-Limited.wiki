@@ -1,4 +1,4 @@
-1. **Endpoint**: `/v1/entrence-exams`
+1. **Endpoint**: `/v1/entrence-exams/{id}`
 2. **Method**: `GET`
 3. **Headers**: 
 
@@ -17,14 +17,12 @@ Field            | Data type     | Description | Validate
   - Success
 
 ```json
-{
-   [
+{   
     "id": int,
     "name": string,
     "start_time": int,
     "created_at": int,
     "updated_at": int
-   ]
 }
  ```
 
