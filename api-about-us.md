@@ -1,1 +1,1 @@
-1: create about us
+1: create or update about us (chỉ có 1 about us)
