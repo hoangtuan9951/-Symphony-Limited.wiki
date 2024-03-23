@@ -1,5 +1,5 @@
 1. **Endpoint**: `/v1/admin/update/{id}`
-2. **Method**: `GET`
+2. **Method**: `POST`
 3. **Headers**: 
 
 Field            | Data type     | Description | Validate
