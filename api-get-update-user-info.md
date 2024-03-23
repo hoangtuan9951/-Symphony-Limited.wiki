@@ -17,9 +17,9 @@ password | string | password | yes
   - Success
 
 ```json
-[
+{
     "success": true,
-]
+}
  ```
 
  - Error:
