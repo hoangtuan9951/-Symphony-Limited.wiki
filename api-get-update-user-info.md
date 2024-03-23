@@ -1,4 +1,4 @@
-1. **Endpoint**: `/v1/admin`
+1. **Endpoint**: `/v1/admin/update/{id}`
 2. **Method**: `GET`
 3. **Headers**: 
 
