@@ -19,13 +19,7 @@ start_time | int | start time | no
 
 ```json
 {
-   [
-    "id": int,
-    "name": string,
-    "start_time": int,
-    "created_at": int,
-    "updated_at": int
-   ]
+   "success": true
 }
  ```
 
