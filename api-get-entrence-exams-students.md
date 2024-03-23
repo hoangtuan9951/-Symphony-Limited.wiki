@@ -21,8 +21,10 @@ Field            | Data type     | Description | Validate
     "id": int,
     "student_id":int,
     "entrence_exam_id": string,
-    ""
-    "role": string
+    "grade": int,
+    "admin_id": int,
+    "created_at": int,
+    "updated_at": int
 }
  ```
 
