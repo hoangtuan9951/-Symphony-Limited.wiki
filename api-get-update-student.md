@@ -1,5 +1,5 @@
-1. **Endpoint**: `/v1/admin/student/add`
-2. **Method**: `GET`
+1. **Endpoint**: `/v1/admin/student/edit/{id}`
+2. **Method**: `POST`
 3. **Headers**: 
 
 Field            | Data type     | Description | Validate
