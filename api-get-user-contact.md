@@ -17,7 +17,7 @@ Field            | Data type     | Description | Validate
   - Success
 
 ```json
-{
+[{
     "id": int
     "name": string,
     "email": string,
@@ -26,7 +26,7 @@ Field            | Data type     | Description | Validate
     "status": string,
     "created_at": int,
     "updated_at": int
-}
+}]
  ```
 
  - Error:
