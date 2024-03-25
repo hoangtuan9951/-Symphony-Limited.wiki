@@ -1,4 +1,4 @@
-1. **Endpoint**: `/v1/admin/detailclass`
+1. **Endpoint**: `/v1/admin/classes`
 2. **Method**: `GET`
 3. **Headers**: 
 
